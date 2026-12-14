@@ -1,0 +1,41 @@
+{
+  "capUsd": 10,
+  "dailyPolicyUsd": 25,
+  "astraSpendUsd": 1.405869,
+  "everydaySpendUsd": 0.362988,
+  "totalSpendUsd": 1.768857,
+  "astraCalls": 77,
+  "over272kCalls": 0,
+  "blockedCalls": 0,
+  "byArm": {
+    "armB": {
+      "astraSpendUsd": 0,
+      "everydaySpendUsd": 0.042079,
+      "totalSpendUsd": 0.042079,
+      "astraCalls": 0,
+      "over272kCalls": 0
+    },
+    "armA": {
+      "astraSpendUsd": 1.367885,
+      "everydaySpendUsd": 0,
+      "totalSpendUsd": 1.367885,
+      "astraCalls": 74,
+      "over272kCalls": 0
+    },
+    "armC": {
+      "astraSpendUsd": 0.021928,
+      "everydaySpendUsd": 0.310823,
+      "totalSpendUsd": 0.332751,
+      "astraCalls": 1,
+      "over272kCalls": 0
+    },
+    "smoke": {
+      "astraSpendUsd": 0.016056,
+      "everydaySpendUsd": 0.010085,
+      "totalSpendUsd": 0.026141,
+      "astraCalls": 2,
+      "over272kCalls": 0
+    }
+  },
+  "updatedAt": "2026-12-14T09:44:32.873Z"
+}

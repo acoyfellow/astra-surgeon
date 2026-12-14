@@ -1,0 +1,333 @@
+{
+  "benchmark": "gleam-agents/bench/hard",
+  "tasks": [
+    "catalog-search",
+    "report-currency-mix",
+    "csv-parse",
+    "format-negative-code",
+    "allocate-remainder"
+  ],
+  "mocksUsed": false,
+  "arms": {
+    "armB": {
+      "label": "Cheap Everyday Baseline (gpt-5.6-luna)",
+      "model": "gpt-5.6-luna",
+      "passed": 4,
+      "total": 5,
+      "passRate": 0.8,
+      "astraSpendUsd": 0,
+      "everydaySpendUsd": 0.042079,
+      "totalSpendUsd": 0.042079,
+      "tasks": [
+        {
+          "task": "catalog-search",
+          "passed": true,
+          "gradeOutput": "...\n",
+          "exitCode": 0,
+          "elapsedMs": 37235,
+          "turns": 13,
+          "maxContextTokens": 7716,
+          "astraSpendUsd": 0,
+          "everydaySpendUsd": 0.009928,
+          "bursts": 0,
+          "burstDetails": [],
+          "abortedReason": null,
+          "stderr": ""
+        },
+        {
+          "task": "report-currency-mix",
+          "passed": false,
+          "gradeOutput": ".X.\n\nFailed tests:\n\n✖ report: mixed currencies, blocks in first-seen order (0.519042ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n  + actual - expected\n  \n  + 'E1 OR 25.99\\nE2 OR 25.99\\nTOTAL 51.98\\n\\nU1 OR 15.99\\nTOTAL 15.99'\n  - 'E1 OR 25.99\\nE2 OR 25.99\\nTOTAL EUR 51.98\\n\\nU1 OR 15.99\\nTOTAL USD 15.99'\n  \n      at TestContext.<anonymous> (file://<repo>/runs/armB/report-currency-mix/test/accept/report-currency-mix.test.ts:16:10)\n      at Test.runInAsyncScope (node:internal/test_runner/test:897:14)\n      at Test.run (node:internal/test_runner/test:1447:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:1019:18)\n      at Test.postRun (node:internal/test_runner/test:1587:19)\n      at Test.run (node:internal/test_runner/test:1512:12)\n      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: 'E1 OR 25.99\\nE2 OR 25.99\\nTOTAL 51.98\\n\\nU1 OR 15.99\\nTOTAL 15.99',\n    expected: 'E1 OR 25.99\\nE2 OR 25.99\\nTOTAL EUR 51.98\\n\\nU1 OR 15.99\\nTOTAL USD 15.99',\n    operator: 'strictEqual',\n    diff: 'simple'\n  }",
+          "exitCode": 0,
+          "elapsedMs": 28771,
+          "turns": 9,
+          "maxContextTokens": 7222,
+          "astraSpendUsd": 0,
+          "everydaySpendUsd": 0.008221,
+          "bursts": 0,
+          "burstDetails": [],
+          "abortedReason": null,
+          "stderr": ""
+        },
+        {
+          "task": "csv-parse",
+          "passed": true,
+          "gradeOutput": "...\n",
+          "exitCode": 0,
+          "elapsedMs": 44262,
+          "turns": 11,
+          "maxContextTokens": 7387,
+          "astraSpendUsd": 0,
+          "everydaySpendUsd": 0.010564,
+          "bursts": 0,
+          "burstDetails": [],
+          "abortedReason": null,
+          "stderr": ""
+        },
+        {
+          "task": "format-negative-code",
+          "passed": true,
+          "gradeOutput": "...\n",
+          "exitCode": 0,
+          "elapsedMs": 19376,
+          "turns": 7,
+          "maxContextTokens": 7630,
+          "astraSpendUsd": 0,
+          "everydaySpendUsd": 0.007668,
+          "bursts": 0,
+          "burstDetails": [],
+          "abortedReason": null,
+          "stderr": ""
+        },
+        {
+          "task": "allocate-remainder",
+          "passed": true,
+          "gradeOutput": "...\n",
+          "exitCode": 0,
+          "elapsedMs": 19513,
+          "turns": 5,
+          "maxContextTokens": 5372,
+          "astraSpendUsd": 0,
+          "everydaySpendUsd": 0.005698,
+          "bursts": 0,
+          "burstDetails": [],
+          "abortedReason": null,
+          "stderr": ""
+        }
+      ],
+      "completedAt": "2026-12-13T21:39:26.936Z"
+    },
+    "armA": {
+      "label": "Pure gpt-6.3-astra Baseline",
+      "model": "gpt-6.3-astra",
+      "passed": 4,
+      "total": 5,
+      "passRate": 0.8,
+      "astraSpendUsd": 0.437723,
+      "everydaySpendUsd": 0,
+      "totalSpendUsd": 0.437723,
+      "tasks": [
+        {
+          "task": "catalog-search",
+          "passed": true,
+          "gradeOutput": "...\n",
+          "exitCode": 0,
+          "elapsedMs": 28450,
+          "turns": 6,
+          "maxContextTokens": 4416,
+          "astraSpendUsd": 0.111381,
+          "everydaySpendUsd": 0,
+          "bursts": 0,
+          "burstDetails": [],
+          "abortedReason": null,
+          "stderr": ""
+        },
+        {
+          "task": "report-currency-mix",
+          "passed": true,
+          "gradeOutput": "...\n",
+          "exitCode": 0,
+          "elapsedMs": 28111,
+          "turns": 8,
+          "maxContextTokens": 5298,
+          "astraSpendUsd": 0.118268,
+          "everydaySpendUsd": 0,
+          "bursts": 0,
+          "burstDetails": [],
+          "abortedReason": null,
+          "stderr": ""
+        },
+        {
+          "task": "csv-parse",
+          "passed": true,
+          "gradeOutput": "...\n",
+          "exitCode": 0,
+          "elapsedMs": 29602,
+          "turns": 6,
+          "maxContextTokens": 4531,
+          "astraSpendUsd": 0.114519,
+          "everydaySpendUsd": 0,
+          "bursts": 0,
+          "burstDetails": [],
+          "abortedReason": null,
+          "stderr": ""
+        },
+        {
+          "task": "format-negative-code",
+          "passed": true,
+          "gradeOutput": "...\n",
+          "exitCode": 0,
+          "elapsedMs": 16505,
+          "turns": 4,
+          "maxContextTokens": 4992,
+          "astraSpendUsd": 0.093555,
+          "everydaySpendUsd": 0,
+          "bursts": 0,
+          "burstDetails": [],
+          "abortedReason": null,
+          "stderr": ""
+        },
+        {
+          "task": "allocate-remainder",
+          "passed": false,
+          "gradeOutput": "X\n\nFailed tests:\n\n✖ test/accept/allocate-remainder.test.ts (67.613ms)\n  'test failed'",
+          "exitCode": 143,
+          "elapsedMs": 120018,
+          "turns": 0,
+          "maxContextTokens": 0,
+          "astraSpendUsd": 0,
+          "everydaySpendUsd": 0,
+          "bursts": 0,
+          "burstDetails": [],
+          "abortedReason": "TIMEOUT_120000ms",
+          "stderr": ""
+        }
+      ],
+      "completedAt": "2026-12-14T09:40:36.228Z"
+    },
+    "armC": {
+      "label": "Astra Surgeon (gpt-5.6-luna + stateless <25k ask_astra gpt-6.3-astra)",
+      "model": "gpt-5.6-luna",
+      "passed": 5,
+      "total": 5,
+      "passRate": 1,
+      "astraSpendUsd": 0,
+      "everydaySpendUsd": 0.138936,
+      "totalSpendUsd": 0.138936,
+      "tasks": [
+        {
+          "task": "catalog-search",
+          "passed": true,
+          "gradeOutput": "...\n",
+          "exitCode": 0,
+          "elapsedMs": 102867,
+          "turns": 13,
+          "maxContextTokens": 7382,
+          "astraSpendUsd": 0,
+          "everydaySpendUsd": 0.038326,
+          "bursts": 1,
+          "burstDetails": [
+            {
+              "mode": "judge",
+              "escalatedToAstra": false,
+              "verdict": "FIX",
+              "briefTokens": 1857,
+              "prefixHash": "f0d00e0e238a",
+              "costUsd": 0,
+              "everydayCostUsd": 0.02894,
+              "cumulativeAstraUsd": 1.405869
+            }
+          ],
+          "abortedReason": null,
+          "stderr": ""
+        },
+        {
+          "task": "report-currency-mix",
+          "passed": true,
+          "gradeOutput": "...\n",
+          "exitCode": 0,
+          "elapsedMs": 27318,
+          "turns": 9,
+          "maxContextTokens": 6860,
+          "astraSpendUsd": 0,
+          "everydaySpendUsd": 0.016702,
+          "bursts": 1,
+          "burstDetails": [
+            {
+              "mode": "judge",
+              "escalatedToAstra": false,
+              "verdict": "SHIP",
+              "briefTokens": 1331,
+              "prefixHash": "13bc4cf2e940",
+              "costUsd": 0,
+              "everydayCostUsd": 0.009245,
+              "cumulativeAstraUsd": 1.405869
+            }
+          ],
+          "abortedReason": null,
+          "stderr": ""
+        },
+        {
+          "task": "csv-parse",
+          "passed": true,
+          "gradeOutput": "...\n",
+          "exitCode": 0,
+          "elapsedMs": 29911,
+          "turns": 5,
+          "maxContextTokens": 4722,
+          "astraSpendUsd": 0,
+          "everydaySpendUsd": 0.024274,
+          "bursts": 1,
+          "burstDetails": [
+            {
+              "mode": "judge",
+              "escalatedToAstra": false,
+              "verdict": "SHIP",
+              "briefTokens": 1263,
+              "prefixHash": "0b364b1c67a9",
+              "costUsd": 0,
+              "everydayCostUsd": 0.018655,
+              "cumulativeAstraUsd": 1.405869
+            }
+          ],
+          "abortedReason": null,
+          "stderr": ""
+        },
+        {
+          "task": "format-negative-code",
+          "passed": true,
+          "gradeOutput": "...\n",
+          "exitCode": 0,
+          "elapsedMs": 46310,
+          "turns": 8,
+          "maxContextTokens": 8223,
+          "astraSpendUsd": 0,
+          "everydaySpendUsd": 0.025183,
+          "bursts": 1,
+          "burstDetails": [
+            {
+              "mode": "judge",
+              "escalatedToAstra": false,
+              "verdict": "SHIP",
+              "briefTokens": 2639,
+              "prefixHash": "6a47f79a82a1",
+              "costUsd": 0,
+              "everydayCostUsd": 0.01728,
+              "cumulativeAstraUsd": 1.405869
+            }
+          ],
+          "abortedReason": null,
+          "stderr": ""
+        },
+        {
+          "task": "allocate-remainder",
+          "passed": true,
+          "gradeOutput": "...\n",
+          "exitCode": 0,
+          "elapsedMs": 29746,
+          "turns": 9,
+          "maxContextTokens": 7298,
+          "astraSpendUsd": 0,
+          "everydaySpendUsd": 0.034451,
+          "bursts": 1,
+          "burstDetails": [
+            {
+              "mode": "judge",
+              "escalatedToAstra": false,
+              "verdict": "FIX",
+              "briefTokens": 2926,
+              "prefixHash": "f2e88bc21aa2",
+              "costUsd": 0,
+              "everydayCostUsd": 0.02592,
+              "cumulativeAstraUsd": 1.405869
+            }
+          ],
+          "abortedReason": null,
+          "stderr": ""
+        }
+      ],
+      "completedAt": "2026-12-14T09:44:32.991Z"
+    }
+  },
+  "updatedAt": "2026-12-14T09:44:32.991Z"
+}
